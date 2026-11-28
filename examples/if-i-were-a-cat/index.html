@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Егер мен мысық болсам / Anime.js</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html,body{margin:0;height:100%;background:#0f0a24;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Impact,'Arial Black',sans-serif;color:#fff}
+  #wrap{position:relative;width:min(96vw,960px)}
+  svg{width:100%;height:auto;display:block;border:6px solid #000;border-radius:16px;background:#000}
+  .o{stroke:#000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+  #sub{position:absolute;left:4%;right:4%;bottom:5%;text-align:center;font-size:clamp(14px,2.6vw,26px);color:#fff;text-shadow:-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,2px 2px 0 #000;opacity:0;line-height:1.25}
+  #bar{width:min(96vw,960px);height:8px;background:#312e81;margin-top:10px;border-radius:4px;overflow:hidden}
+  #bar i{display:block;height:100%;width:0;background:#facc15}
+  .btns{margin-top:10px}
+  button{font:bold 16px Impact;padding:8px 16px;border:3px solid #000;border-radius:12px;background:#facc15;cursor:pointer;margin:0 4px}
+  .scene{opacity:0}
+</style>
+</head>
+<body>
+<div id="wrap">
+<svg id="stage" viewBox="0 0 800 450">
+<defs>
+  <g id="catdef">
+    <g class="tail"><path class="o" d="M-50 -10 q-40 -30 -20 -60" fill="none" stroke-width="10"/></g>
+    <ellipse class="o" cx="0" cy="0" rx="55" ry="32" fill="#fb923c"/>
+    <g class="head">
+      <circle class="o" cx="50" cy="-22" r="28" fill="#fb923c"/>
+      <path class="o" d="M32 -44 l-4 -26 l20 14z M62 -46 l12 -24 l8 28z" fill="#fb923c"/>
+      <g class="eyes">
+        <ellipse cx="60" cy="-26" rx="7" ry="10" fill="#fff"/><ellipse cx="42" cy="-26" rx="7" ry="10" fill="#fff"/>
+        <circle cx="62" cy="-26" r="3.5" fill="#000"/><circle cx="44" cy="-26" r="3.5" fill="#000"/>
+      </g>
+      <path class="o" d="M48 -10 q6 6 12 0" fill="none" stroke-width="3"/>
+      <path class="o" d="M70 -20 l25 -5 M70 -14 l25 4" stroke-width="2" fill="none"/>
+    </g>
+    <rect class="o" x="-35" y="22" width="16" height="22" rx="7" fill="#f97316"/>
+    <rect class="o" x="25" y="22" width="16" height="22" rx="7" fill="#f97316"/>
+  </g>
+</defs>
+
+<!-- SCENE 1: morning -->
+<g id="s1" class="scene">
+  <rect width="800" height="450" fill="#fde68a"/>
+  <rect class="o" x="470" y="40" width="260" height="230" fill="#7dd3fc"/>
+  <clipPath id="winclip"><rect x="472" y="42" width="256" height="226"/></clipPath>
+  <g clip-path="url(#winclip)"><circle id="sun1" cx="600" cy="300" r="45" fill="#facc15" stroke="#000" stroke-width="4"/></g>
+  <path class="o" d="M600 42 V268 M472 155 H728" fill="none"/>
+  <rect class="o" x="-10" y="340" width="820" height="120" fill="#b45309"/>
+  <rect class="o" x="60" y="300" width="360" height="60" rx="20" fill="#ef4444"/>
+  <g transform="translate(260 290)"><g id="cat1"><use href="#catdef"/></g></g>
+  <text id="zzz" x="330" y="230" font-size="36" fill="#6d28d9" stroke="#000" stroke-width="1.5">Z z z</text>
+</g>
+
+<!-- SCENE 2: kitchen -->
+<g id="s2" class="scene">
+  <rect width="800" height="450" fill="#bae6fd"/>
+  <rect class="o" x="-10" y="330" width="820" height="130" fill="#d6b88a"/>
+  <ellipse class="o" cx="560" cy="355" rx="85" ry="22" fill="#ec4899"/>
+  <g id="fish"><ellipse class="o" cx="560" cy="338" rx="45" ry="16" fill="#38bdf8"/><path class="o" d="M600 338 l28 -16 v32z" fill="#38bdf8"/><circle cx="535" cy="334" r="3.5" fill="#000"/></g>
+  <g transform="translate(0 300)"><g id="cat2"><use href="#catdef"/></g></g>
+  <g id="hearts2" opacity="0" fill="#ec4899" class="o"><path d="M590 250 q-18 -22 -30 -4 q-8 14 30 34 q38 -20 30 -34 q-12 -18 -30 4z"/></g>
+</g>
+
+<!-- SCENE 3: garden -->
+<g id="s3" class="scene">
+  <rect width="800" height="450" fill="#7dd3fc"/>
+  <circle class="o" cx="90" cy="70" r="38" fill="#facc15"/>
+  <rect class="o" x="-10" y="320" width="820" height="140" fill="#4ade80"/>
+  <g class="o" fill="#fff"><ellipse cx="400" cy="80" rx="50" ry="18"/><ellipse cx="435" cy="70" rx="30" ry="16"/></g>
+  <g id="bfly"><path class="o" d="M0 0 q-20 -26 -30 -6 q-6 20 30 6z M0 0 q20 -26 30 -6 q6 20 -30 6z" fill="#a78bfa"/><path class="o" d="M0 -4 v14" fill="none"/></g>
+  <g transform="translate(0 300)"><g id="cat3"><use href="#catdef"/></g></g>
+</g>
+
+<!-- SCENE 4: table -->
+<g id="s4" class="scene">
+  <rect width="800" height="450" fill="#ddd6fe"/>
+  <rect class="o" x="-10" y="380" width="820" height="80" fill="#a16207"/>
+  <rect class="o" x="320" y="250" width="320" height="22" fill="#d97706"/>
+  <rect class="o" x="345" y="272" width="22" height="108" fill="#d97706"/>
+  <rect class="o" x="595" y="272" width="22" height="108" fill="#d97706"/>
+  <g transform="translate(400 250)"><g id="cup"><g id="cupin"><path class="o" d="M-24 -40 h48 l-6 40 h-36z" fill="#fff"/><path class="o" d="M24 -30 q22 4 0 22" fill="none"/></g></g></g>
+  <g transform="translate(180 300)"><g id="cat4"><use href="#catdef"/></g></g>
+  <g transform="translate(690 330)"><g id="crash" opacity="0"><path class="o" fill="#ec4899" d="M0 -50 l15 30 35 -20 -10 35 40 5 -35 20 25 30 -40 -10 -5 35 -25 -30 -30 25 5 -35 -40 -5 35 -20 -20 -30 35 10z"/><text x="0" y="10" text-anchor="middle" font-size="30" fill="#fff" stroke="#000" stroke-width="2">ШАҢ!</text></g></g>
+</g>
+
+<!-- SCENE 5: box -->
+<g id="s5" class="scene">
+  <rect width="800" height="450" fill="#fecdd3"/>
+  <rect class="o" x="-10" y="360" width="820" height="100" fill="#fda4af"/>
+  <g transform="translate(-20 330)"><g id="cat5"><use href="#catdef"/></g></g>
+  <g id="box"><rect class="o" x="420" y="280" width="260" height="130" fill="#d6a05d"/><path class="o" d="M420 280 l-20 -28 h300 l-20 28z" fill="#e8b97a"/><rect x="520" y="320" width="60" height="22" fill="#fff" stroke="#000" stroke-width="3"/></g>
+</g>
+
+<!-- SCENE 6: night -->
+<g id="s6" class="scene">
+  <rect width="800" height="450" fill="#1e1b4b"/>
+  <circle class="o" cx="650" cy="90" r="42" fill="#fef9c3"/><circle cx="635" cy="80" r="8" fill="#e2e8f0"/>
+  <g id="stars6" fill="#fde047"></g>
+  <rect class="o" x="-10" y="360" width="820" height="100" fill="#4c1d95"/>
+  <!-- owner lap -->
+  <path class="o" d="M150 400 q120 -110 330 -40 q40 14 60 50 h-420z" fill="#3b82f6"/>
+  <g transform="translate(330 320)"><g id="cat6"><use href="#catdef"/></g></g>
+  <text id="purr" x="470" y="250" font-size="30" fill="#f9a8d4" stroke="#000" stroke-width="1.5" opacity="0">ПУРР… ПУРР…</text>
+  <text id="zzz6" x="400" y="240" font-size="34" fill="#c4b5fd" stroke="#000" stroke-width="1.5" opacity="0">Z z z</text>
+  <text id="end" x="400" y="150" text-anchor="middle" font-size="64" fill="#facc15" stroke="#000" stroke-width="3" opacity="0">АЯҚТАЛДЫ</text>
+</g>
+
+<rect id="fade" width="800" height="450" fill="#000" opacity="0"/>
+</svg>
+<div id="sub"></div>
+</div>
+<div id="bar"><i id="prog"></i></div>
+<div class="btns"><button onclick="play()">▶ Қосу / Қайта</button></div>
+
+<script src="../../dist/bundles/anime.umd.min.js"></script>
+<script>
+const { animate, createTimeline, spring, utils } = anime;
+const $ = s => document.querySelector(s);
+const svgNS='http://www.w3.org/2000/svg';
+// stars
+for(let i=0;i<22;i++){const c=document.createElementNS(svgNS,'circle');c.setAttribute('cx',Math.random()*800);c.setAttribute('cy',Math.random()*300);c.setAttribute('r',1.5+Math.random()*2.5);c.classList.add('st');$('#stars6').appendChild(c);}
+
+const lines = [
+ 'Егер мен мысық болсам, таңым күннің нұрымен басталар еді…',
+ 'Бірінші ісім — балық! Мысықтың өмірі дәмнен басталады.',
+ 'Күндіз — бақта. Көбелекті қуамын, қолыма түспесе де.',
+ 'Үстелдегі кесені түсіремін. Неге? Себебі түсіруге болады!',
+ 'Қорап көрдім бе — ішінде боламын. Сыйса да, сыймаса да!',
+ 'Ал түнде — сүйікті адамның тізесінде. Мысық болу — бақыт.'
+];
+const sub=$('#sub');
+function say(i){sub.textContent=lines[i];animate(sub,{opacity:[0,1],translateY:[10,0],duration:500});}
+const S=['#s1','#s2','#s3','#s4','#s5','#s6'];
+const T=i=>i*10000;
+let tl;
+const catEyes = id => `${id} .eyes`;
+
+function build(){
+  if(tl) tl.revert?.();
+  utils.set(S,{opacity:0}); utils.set('#fade',{opacity:0}); utils.set(sub,{opacity:0});
+  tl = createTimeline({defaults:{ease:'linear'},autoplay:false,
+     onUpdate:self=>{$('#prog').style.width=(self.currentTime/60000*100)+'%'}});
+
+  // scene switching with cross fades
+  S.forEach((s,i)=>{
+    tl.add(s,{opacity:[0,1],duration:500},T(i));
+    if(i<5) tl.add(s,{opacity:0,duration:500},T(i+1)-100);
+    tl.call(()=>say(i),T(i)+300);
+  });
+
+  // ----- S1
+  tl.add('#sun1',{translateY:[0,-120],duration:8000,ease:'outQuad'},T(0))
+    .add('#cat1',{rotate:[0,0],duration:1},T(0));
+  utils.set('#cat1 .eyes',{scaleY:.08,transformOrigin:'50px -26px'});
+  tl.add('#zzz',{translateY:[0,-30],opacity:[1,.2],duration:2000,loop:3},T(0)+300)
+    .add('#cat1 .eyes',{scaleY:[.08,1],duration:400},T(0)+6500)
+    .add('#cat1',{scaleX:[1,1.2],scaleY:[1,.85],duration:700,transformOrigin:'0px 40px',alternate:true,loop:1},T(0)+7200)
+    .add('#zzz',{opacity:0,duration:200},T(0)+6000);
+
+  // ----- S2
+  tl.add('#cat2',{translateX:[-250,430],duration:3500,ease:'outQuad'},T(1))
+    .add('#fish',{scale:[1,0],duration:2500,transformOrigin:'560px 338px'},T(1)+5000)
+    .add('#cat2 .head',{rotate:[0,10],duration:300,transformOrigin:'50px -22px',alternate:true,loop:8},T(1)+4800)
+    .add('#hearts2',{opacity:[0,1],translateY:[0,-80],duration:2000},T(1)+7500);
+
+  // ----- S3
+  tl.add('#bfly',{translateX:[100,720],duration:9000},T(2))
+    .add('#bfly',{translateY:[250,120],duration:1200,alternate:true,loop:7,ease:'inOutSine'},T(2))
+    .add('#cat3',{translateX:[-250,560],duration:9000},T(2))
+    .add('#cat3',{translateY:[0,-60],duration:450,alternate:true,loop:19,ease:'outQuad'},T(2));
+
+  // ----- S4
+  tl.add('#cat4',{translateX:[-150,60],duration:2500},T(3))
+    .add('#cup',{translateX:[0,160],duration:1400,ease:'inOutQuad'},T(3)+3500)
+    .add('#cat4 .head',{rotate:[0,-10],duration:300,transformOrigin:'50px -22px',alternate:true,loop:1},T(3)+3300)
+    .add('#cup',{translateY:[0,130],rotate:[0,220],duration:700,ease:'inQuad'},T(3)+5000)
+    .add('#crash',{opacity:[0,1],scale:[.2,1],duration:500,ease:spring({bounce:.7}),transformOrigin:'0px 0px'},T(3)+5700)
+    .add('#cat4 .eyes',{scale:[1,1.5],duration:300,transformOrigin:'50px -26px'},T(3)+5700);
+  // cup spills / disappears
+  tl.add('#cup',{opacity:[1,0],duration:400},T(3)+7500).add('#crash',{opacity:0,duration:400},T(3)+8200);
+
+  // ----- S5
+  tl.add('#cat5',{translateX:[-250,500],duration:3200,ease:'outQuad'},T(4))
+    .add('#cat5',{translateY:[0,-45],scale:[1,.75],duration:900,transformOrigin:'0px 0px'},T(4)+3300)
+    .add('#box',{rotate:[-3,3],duration:200,alternate:true,loop:12,transformOrigin:'550px 400px'},T(4)+4500)
+    .add('#cat5 .head',{translateY:[0,-6],duration:600,alternate:true,loop:5},T(4)+4500);
+
+  // ----- S6
+  tl.add('#cat6',{rotate:[0,-6],duration:2000,alternate:true,loop:3,transformOrigin:'0px 40px'},T(5))
+    .add('#purr',{opacity:[0,1],translateY:[0,-12],duration:1500,alternate:true,loop:3},T(5)+500)
+    .add('#zzz6',{opacity:[0,1],translateY:[0,-25],duration:2000,loop:2},T(5)+1500)
+    .add('.st',{opacity:[.2,1],duration:700,alternate:true,loop:8,delay:utils.stagger(120)},T(5))
+    .add('#end',{opacity:[0,1],scale:[.3,1],duration:1200,ease:spring({bounce:.6}),transformOrigin:'400px 150px'},T(5)+6500)
+    .add('#fade',{opacity:[0,1],duration:2000},T(6)-2200);
+  utils.set('#cat6 .eyes',{scaleY:.08,transformOrigin:'50px -26px'});
+}
+// ambient cat motion (tails, blinks)
+animate('.tail',{rotate:[-10,12],duration:420,alternate:true,loop:true,transformOrigin:'-50px -10px'});
+
+window.play=()=>{build();tl.restart();};
+build();
+window.seekTo=ms=>{tl.pause();tl.seek(ms);};
+play();
+</script>
+</body>
+</html>
