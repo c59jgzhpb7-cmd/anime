@@ -23,8 +23,8 @@ export const S1: React.FC = () => {
           ))}
         </div>
       </AbsoluteFill>
-      <Pop delay={60} style={{position: 'absolute', left: 0, right: 0, bottom: 170, textAlign: 'center', fontSize: 48, fontWeight: 500, color: C.soft}}>Компанияны басқарудағы коммуникация</Pop>
-      <Pop delay={90} style={{position: 'absolute', left: 0, right: 0, bottom: 90, textAlign: 'center', fontSize: 40, fontWeight: 700, color: C.gold}}>Есімхан</Pop>
+      <Pop delay={60} style={{position: 'absolute', left: 0, right: 0, bottom: 270, textAlign: 'center', fontSize: 48, fontWeight: 500, color: C.soft}}>Компанияны басқарудағы коммуникация</Pop>
+      <Pop delay={90} style={{position: 'absolute', left: 0, right: 0, bottom: 190, textAlign: 'center', fontSize: 40, fontWeight: 700, color: C.gold}}>Есімхан</Pop>
     </Bg>
   );
 };

@@ -1,23 +1,37 @@
 import React from 'react';
-import {Composition, Series} from 'remotion';
+import {Composition, Html5Audio, Series, staticFile} from 'remotion';
 import {SCENES} from './scenes';
 import {FontTest} from './FontTest';
+import {Subtitle} from './Subtitle';
+import {FPS, sceneFrames} from './voice';
 
-export const SCENE_FRAMES = 300; // placeholder: 10 s per scene, to be re-timed to the voice
+const Scene: React.FC<{i: number}> = ({i}) => {
+  const S = SCENES[i];
+  return (
+    <>
+      <S />
+      <Subtitle index={i} />
+      <Html5Audio src={staticFile(`audio/s${i + 1}.mp3`)} />
+    </>
+  );
+};
+
+const TOTAL = SCENES.reduce((a, _, i) => a + sceneFrames(i), 0);
+
 export const Lesson: React.FC = () => (
   <Series>
-    {SCENES.map((S, i) => (
-      <Series.Sequence key={i} durationInFrames={SCENE_FRAMES}><S /></Series.Sequence>
+    {SCENES.map((_, i) => (
+      <Series.Sequence key={i} durationInFrames={sceneFrames(i)}><Scene i={i} /></Series.Sequence>
     ))}
   </Series>
 );
 
 export const Root: React.FC = () => (
   <>
-    <Composition id="Lesson" component={Lesson} durationInFrames={SCENE_FRAMES * SCENES.length} fps={30} width={1920} height={1080} />
-    {SCENES.map((S, i) => (
-      <Composition key={i} id={`S${i + 1}`} component={S} durationInFrames={SCENE_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="Lesson" component={Lesson} durationInFrames={TOTAL} fps={FPS} width={1920} height={1080} />
+    {SCENES.map((_, i) => (
+      <Composition key={i} id={`S${i + 1}`} component={Scene} defaultProps={{i}} durationInFrames={sceneFrames(i)} fps={FPS} width={1920} height={1080} />
     ))}
-    <Composition id="FontTest" component={FontTest} durationInFrames={30} fps={30} width={1920} height={1080} />
+    <Composition id="FontTest" component={FontTest} durationInFrames={30} fps={FPS} width={1920} height={1080} />
   </>
 );

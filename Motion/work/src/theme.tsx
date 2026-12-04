@@ -83,9 +83,7 @@ export const Person: React.FC<{x: number; y: number; s?: number; delay?: number;
   </Pop>
 );
 
-export const Caption: React.FC<{children: React.ReactNode; delay?: number}> = ({children, delay = 0}) => {
-  const p = usePop(delay, 18);
-  return <div style={{position: 'absolute', left: 120, right: 120, bottom: 90, fontSize: 44, fontWeight: 500, color: C.soft, opacity: p}}>{children}</div>;
-};
+// Narration is shown as subtitles instead; kept as no-op so scenes stay unchanged.
+export const Caption: React.FC<{children?: React.ReactNode; delay?: number}> = () => null;
 
 export const fadeOut = (f: number, total: number) => interpolate(f, [total - 8, total], [1, 0], {extrapolateLeft: 'clamp'});
