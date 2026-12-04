@@ -8,3 +8,5 @@
 .pi/allowed-paths.json
 node_modules
 CLAUDE.md
+Motion/work/node_modules/
+Motion/work/out/*.mp4
