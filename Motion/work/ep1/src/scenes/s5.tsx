@@ -4,7 +4,7 @@ import {C} from '../lib';
 export const S5:React.FC=()=>{
   const f=useCurrentFrame();
   const a=interpolate(f,[0,40],[0,1],{extrapolateRight:'clamp'});
-  const z=1+f*.0007;
+  const z=1+f*.0007;const bl=(f%100<5)?.12:1;
   return <AbsoluteFill style={{background:'#010206'}}>
     <svg width={1920} height={1080} style={{transform:`scale(${z})`,transformOrigin:'960px 480px'}}>
       <defs><radialGradient id="rg"><stop offset="0" stopColor="#ff2a1d" stopOpacity=".55"/><stop offset="1" stopColor="#ff2a1d" stopOpacity="0"/></radialGradient></defs>
@@ -15,7 +15,7 @@ export const S5:React.FC=()=>{
       <g opacity={a}>
         <circle cx={960} cy={740} r={150} fill="#02040a" stroke="#14243d" strokeWidth={3}/>
         <path d="M600,1080 Q620,830 780,800 L1140,800 Q1300,830 1320,1080 Z" fill="#02040a" stroke="#14243d" strokeWidth={3}/>
-        <ellipse cx={820} cy={740} rx={18} ry={13} fill="#fff"/><ellipse cx={1100} cy={740} rx={18} ry={13} fill="#fff"/>
+        <ellipse cx={820} cy={740} rx={18} ry={13*bl} fill="#fff"/><ellipse cx={1100} cy={740} rx={18} ry={13*bl} fill="#fff"/>
         <ellipse cx={820} cy={740} rx={42} ry={30} fill="#fff" opacity={.1}/><ellipse cx={1100} cy={740} rx={42} ry={30} fill="#fff" opacity={.1}/>
       </g>
     </svg>

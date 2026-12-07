@@ -19,7 +19,7 @@ export const S1:React.FC=()=>{
         <rect x={1060} y={690} width={46} height={100} fill={C.ink}/><rect x={650} y={600} width={10} height={190} fill={C.ink}/>
         <rect x={780} y={715} width={26} height={20} fill="#ffb84a" opacity={.8}/><rect x={830} y={715} width={26} height={20} fill="#ffb84a" opacity={.5}/>
         <rect x={840} y={660} width={28} height={22} fill="#ff3b30" opacity={.9}/>
-        <Person x={1180} y={792} h={92} eye="#fff"/>
+        <Person x={1180} y={792} h={92} eye="#fff" armR={-10+Math.sin(f/18)*10} armL={10}/>
       </g>
       {wave(1920,16,90,f/18,850,'#080810')}
       {wave(1920,22,70,f/12+2,935,C.ink)}

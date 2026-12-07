@@ -27,7 +27,7 @@ export const S2:React.FC=()=>{
         <rect x={600} y={668} width={210} height={14} fill={C.red} opacity={.7}/>
       </g>
       {[0,1,2,3].map(i=>{const p=((f/48)+i/4)%1;return <circle key={i} cx={630} cy={725} r={90+p*520} fill="none" stroke={C.red} strokeWidth={4} opacity={(1-p)*.5}/>;})}
-      <Person x={1020} y={840} h={430} eye="#fff" flip/>
+      <Person x={1020} y={840+Math.sin(f/20)*3} h={430} eye="#fff" flip lean={Math.min(f/90,1)*7} armL={-8-Math.min(f/90,1)*45} armR={-6}/>
       <rect x={0} y={1040} width={1920} height={40} fill="#000"/>
     </svg>
   </AbsoluteFill>;

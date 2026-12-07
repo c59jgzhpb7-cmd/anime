@@ -26,7 +26,7 @@ export const S3:React.FC=()=>{
       {/* қан іздері */}
       {feet.map((p,i)=><ellipse key={i} cx={p.x} cy={p.y} rx={26*p.s+4} ry={11*p.s+2} fill="#8e0f0f" opacity={.85}/>)}
       <ellipse cx={vx-250} cy={vy+420} rx={260} ry={46} fill="#6e0a0a" opacity={.6}/>
-      <Person x={vx-260} y={1040} h={470} back/>
+      <Person x={vx-260} y={1040+Math.abs(Math.sin(f/7))*8} h={470} back armL={Math.sin(f/7)*14} armR={-Math.sin(f/7)*14} lean={Math.sin(f/7)*1.5}/>
     </svg>
     <AbsoluteFill style={{background:`radial-gradient(ellipse at 50% 45%,transparent 30%,#000 100%)`}}/>
     <AbsoluteFill style={{background:C.red,opacity:interpolate(f,[148,152,160],[0,.18,0],{extrapolateLeft:'clamp',extrapolateRight:'clamp'})}}/>

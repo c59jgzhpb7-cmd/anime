@@ -17,11 +17,11 @@ export const S6:React.FC=()=>{
       <rect x={960-w} y={150} width={w*2} height={800} fill="url(#lt)" opacity={.92}/>
       <rect x={960-w} y={150} width={w*2} height={800} fill="none" stroke="#0b1626" strokeWidth={10}/>
       <g opacity={bro}>
-        <Person x={960} y={950} h={650} eye="#fff" glow={C.red} lean={4}/>
+        <Person x={960} y={950} h={650} eye="#fff" glow={C.red} lean={4+Math.sin(f/25)*3} armL={10+Math.sin(f/20)*8} armR={-10-Math.sin(f/17)*8}/>
         <ellipse cx={955} cy={950-650*.85} rx={7+eyes*10} ry={5+eyes*6} fill={C.red} opacity={eyes}/>
       </g>
       <rect x={0} y={950} width={1920} height={130} fill={C.ink}/>
-      <Person x={470} y={1070} h={600} back/>
+      <Person x={470+Math.sin(f/3)*1.5} y={1070} h={600} back armL={4} armR={-4}/>
     </svg>
     <AbsoluteFill style={{background:`radial-gradient(ellipse at 50% 45%,transparent 35%,#000 105%)`}}/>
     <AbsoluteFill style={{background:'#000',opacity:out}}/>
