@@ -21,7 +21,7 @@ export const Street: React.FC<{gray?: boolean; walk?: number; sat?: number}> = (
     <Person x={300 + walk} y={640} s={1.4} c="#5F8A6A" pose={20} /><Person x={620 + walk * 0.7} y={650} s={1.4} c="#7A6BA8" /><Person x={1380 - walk} y={640} s={1.4} c="#B88A4A" pose={25} /><Person x={1650 - walk * 0.8} y={650} s={1.4} c="#6B8FB8" />
   </g>
 );
-const Class: React.FC<{gray?: boolean; board?: string}> = ({gray, board}) => (
+export const Class: React.FC<{gray?: boolean; board?: string}> = ({gray, board}) => (
   <g filter={gray ? "url(#gray)" : undefined}>
     <rect width="1920" height="720" fill="#6E8F86" /><rect y="720" width="1920" height="360" fill="#8E6A45" />
     <rect x="380" y="110" width="1160" height="420" rx="10" fill="#27423A" stroke="#B88A4A" strokeWidth="16" />

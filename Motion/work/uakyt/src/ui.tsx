@@ -35,7 +35,7 @@ export const Mascot: React.FC<{x: number; y: number; s?: number; mood?: Mood; ar
   </g>
 );
 
-export const Person: React.FC<{x: number; y: number; s?: number; c?: string; pose?: number}> = ({x, y, s = 1, c = "#8FA0B5", pose = 0}) => (
+export const Person: React.FC<{x: number; y: number; s?: number; c?: string; pose?: number; closed?: boolean; hat?: boolean}> = ({x, y, s = 1, c = "#8FA0B5", pose = 0, closed, hat}) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <line x1="-14" y1="130" x2="-14" y2="230" stroke="#56667C" strokeWidth="16" strokeLinecap="round" />
     <line x1="14" y1="130" x2="14" y2="230" stroke="#56667C" strokeWidth="16" strokeLinecap="round" />
@@ -43,7 +43,8 @@ export const Person: React.FC<{x: number; y: number; s?: number; c?: string; pos
     <line x1="-30" y1="70" x2={-50 - pose} y2="125" stroke={c} strokeWidth="14" strokeLinecap="round" />
     <line x1="30" y1="70" x2={50 + pose} y2="125" stroke={c} strokeWidth="14" strokeLinecap="round" />
     <circle cx="0" cy="20" r="36" fill="#D9DEE6" />
-    <circle cx="-12" cy="18" r="4" fill="#333" /><circle cx="12" cy="18" r="4" fill="#333" />
+    {closed ? <><line x1="-18" y1="18" x2="-6" y2="18" stroke="#333" strokeWidth="4" /><line x1="6" y1="18" x2="18" y2="18" stroke="#333" strokeWidth="4" /></> : <><circle cx="-12" cy="18" r="4" fill="#333" /><circle cx="12" cy="18" r="4" fill="#333" /></>}
+    {hat && <><rect x="-30" y="-24" width="60" height="26" fill="#333" /><rect x="-46" y="0" width="92" height="9" fill="#333" /></>}
   </g>
 );
 

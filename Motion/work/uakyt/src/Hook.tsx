@@ -11,7 +11,7 @@ const Fade: React.FC<{from: number; children: React.ReactNode}> = ({from, childr
 };
 
 // S1.1  0-45: жүріп жатқан көше → қату
-const S11: React.FC = () => {
+export const S11: React.FC = () => {
   const f = useCurrentFrame();
   const walk = f < 40 ? Math.sin(f / 5) * 26 + f * 1.5 : 0;
   const sat = interpolate(f, [40, 48], [1, 0.05], clamp);
@@ -26,7 +26,7 @@ const S11: React.FC = () => {
   );
 };
 // S1.2  тақырып
-const S12: React.FC = () => {
+export const S12: React.FC = () => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
   const lines = [{t: "ЕГЕР СЕН"}, {t: "УАҚЫТТЫ"}, {t: "ТОҚТАТА АЛСАҢ ШЕ?", c: C.gold}];
   const bgShift = interpolate(f, [0, 90], [0, 40], clamp);
@@ -44,7 +44,7 @@ const S12: React.FC = () => {
   );
 };
 // S1.3  үтік/тәпішке
-const S13: React.FC = () => {
+export const S13: React.FC = () => {
   const f = useCurrentFrame();
   const sx = interpolate(f, [0, 36], [-200, 1130], {...clamp, easing: Easing.out(Easing.cubic)});
   const sy = interpolate(f, [0, 36], [130, 300], clamp);
@@ -62,7 +62,7 @@ const S13: React.FC = () => {
   );
 };
 // S1.4 / S2  3D сағат
-const S2: React.FC<{text: string; rot0: number}> = ({text, rot0}) => {
+export const S2: React.FC<{text?: string; rot0: number; pulse?: boolean}> = ({text, rot0, pulse}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
   const pop = spring({frame: f, fps, config: {damping: 14}});
   return (
@@ -70,7 +70,8 @@ const S2: React.FC<{text: string; rot0: number}> = ({text, rot0}) => {
       <Svg><rect width="1920" height="1080" fill="#0F1A33" /><circle cx="960" cy="470" r={620 * (0.6 + 0.4 * pop)} fill="#1E3A8A" opacity=".45" />
         <circle cx="960" cy="470" r={430 + Math.sin(f / 10) * 12} fill="none" stroke={C.gold} strokeWidth="3" opacity=".35" /></Svg>
       <AbsoluteFill style={{transform: `scale(${0.4 + 0.6 * pop})`, transformOrigin: "50% 42%"}}><Watch3D rot={rot0 + f * 0.012} tilt={0.2 + Math.sin(f / 18) * 0.12} /></AbsoluteFill>
-      <Fade from={8}><Sub t={text} /></Fade>
+      {text && <Fade from={8}><Sub t={text} /></Fade>}
+      {pulse && <svg width="1920" height="1080" style={{position: "absolute", inset: 0}}><circle cx="960" cy="150" r={50 + (f % 30) * 3} fill="none" stroke="#F6B330" strokeWidth="6" opacity={1 - (f % 30) / 30} /></svg>}
     </AbsoluteFill>
   );
 };
