@@ -11,11 +11,12 @@ export const FontGate:React.FC<{children:React.ReactNode}>=({children})=>{
 };
 
 // Силуэт: (x,y) — аяқ тұсы, h — биіктік
-export const Person:React.FC<{x:number;y:number;h:number;eye?:string;glow?:string;cap?:boolean;lean?:number;flip?:boolean;back?:boolean;fill?:string}>=
-({x,y,h,eye='#fff',glow,cap,lean=0,flip,back,fill='#02050B'})=>(
+export const Person:React.FC<{x:number;y:number;h:number;eye?:string;glow?:string;cap?:boolean;lean?:number;flip?:boolean;back?:boolean;fill?:string;armL?:number;armR?:number}>=
+({x,y,h,eye='#fff',glow,cap,lean=0,flip,back,fill='#02050B',armL=8,armR=-8})=>(
   <g transform={`translate(${x},${y}) scale(${(flip?-1:1)*h/300},${h/300}) rotate(${lean})`}>
     <path d="M-60,0 L-54,-165 Q-52,-206 -20,-210 L20,-210 Q52,-206 54,-165 L60,0 Z" fill={fill}/>
-    <path d="M-54,-165 L-82,-60 L-66,-55 L-44,-130 Z M54,-165 L82,-60 L66,-55 L44,-130 Z" fill={fill}/>
+    <g transform={`translate(-52,-190) rotate(${armL})`}><path d="M-14,0 L-34,125 L-14,130 L12,20 Z" fill={fill}/></g>
+    <g transform={`translate(52,-190) rotate(${armR})`}><path d="M14,0 L34,125 L14,130 L-12,20 Z" fill={fill}/></g>
     <circle cx={0} cy={-255} r={34} fill={fill}/>
     {cap&&<path d="M-38,-262 Q0,-310 38,-262 L52,-258 L-52,-258 Z" fill={fill}/>}
     {!back&&<>
