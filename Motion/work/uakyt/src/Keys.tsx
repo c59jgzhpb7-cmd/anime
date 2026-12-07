@@ -3,7 +3,7 @@ import {AbsoluteFill} from "remotion";
 import {Svg, Mascot, Person, Sub, Big, C, fontFamily} from "./ui";
 import {Watch3D} from "./Watch3D";
 
-const Room: React.FC<{gray?: boolean}> = ({gray}) => (
+export const Room: React.FC<{gray?: boolean}> = ({gray}) => (
   <g filter={gray ? "url(#gray)" : undefined}>
     <rect width="1920" height="700" fill="#CDBB9A" /><rect y="700" width="1920" height="380" fill="#9A6B3F" />
     <rect x="130" y="150" width="260" height="360" fill="#BFE3F5" stroke="#E86A3A" strokeWidth="14" />
@@ -12,13 +12,13 @@ const Room: React.FC<{gray?: boolean}> = ({gray}) => (
     <rect x="620" y="520" width="480" height="190" rx="14" fill="#3C5A99" />
   </g>
 );
-const Street: React.FC<{gray?: boolean}> = ({gray}) => (
-  <g filter={gray ? "url(#gray)" : undefined}>
+export const Street: React.FC<{gray?: boolean; walk?: number; sat?: number}> = ({gray, walk = 0, sat}) => (
+  <g filter={gray ? "url(#gray)" : undefined} style={sat !== undefined ? {filter: `saturate(${sat}) brightness(${0.85 + 0.15 * sat})`} : undefined}>
     <rect width="1920" height="1080" fill="#BCD4EC" />
     {[0, 1, 2, 3, 4, 5].map(i => <g key={i}><rect x={i * 330 - 40} y={80 + (i % 3) * 60} width="300" height="640" fill={["#8FA3C7", "#7C93BD", "#A5B7D6"][i % 3]} />
       {Array.from({length: 18}).map((_, j) => <rect key={j} x={i * 330 + (j % 3) * 85} y={140 + (i % 3) * 60 + Math.floor(j / 3) * 95} width="55" height="60" fill="#DCEBFA" />)}</g>)}
     <rect y="720" width="1920" height="360" fill="#8D96A6" /><rect y="710" width="1920" height="26" fill="#B7BCC6" />
-    <Person x={300} y={640} s={1.4} c="#5F8A6A" pose={20} /><Person x={620} y={650} s={1.4} c="#7A6BA8" /><Person x={1380} y={640} s={1.4} c="#B88A4A" pose={25} /><Person x={1650} y={650} s={1.4} c="#6B8FB8" />
+    <Person x={300 + walk} y={640} s={1.4} c="#5F8A6A" pose={20} /><Person x={620 + walk * 0.7} y={650} s={1.4} c="#7A6BA8" /><Person x={1380 - walk} y={640} s={1.4} c="#B88A4A" pose={25} /><Person x={1650 - walk * 0.8} y={650} s={1.4} c="#6B8FB8" />
   </g>
 );
 const Class: React.FC<{gray?: boolean; board?: string}> = ({gray, board}) => (
