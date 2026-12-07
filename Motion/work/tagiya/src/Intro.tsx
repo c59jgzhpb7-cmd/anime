@@ -18,7 +18,7 @@ export const Intro: React.FC = () => {
 
   // Маскот: 40–62 запрыгивает в центр, 90–115 уезжает влево и уменьшается.
   const jump = spring({ frame: frame - 40, fps, config: { damping: 9, stiffness: 120 } });
-  const slide = interpolate(frame, [88, 118], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const slide = interpolate(frame, [76, 104], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
   const x = interpolate(slide, [0, 1], [960, 480]);
   const scale = interpolate(slide, [0, 1], [1, 1]);
   const y = interpolate(jump, [0, 1], [700, 0]);
@@ -26,6 +26,11 @@ export const Intro: React.FC = () => {
   const blink = frame % 70 > 62 || (frame > 66 && frame < 70) ? 1 : 0;
   const mouth = frame > 52 && frame < 86 ? 1 : 0;
   const tilt = frame < 62 ? 0 : Math.sin((frame - 62) / 6) * 2.5 * Math.max(0, 1 - (frame - 62) / 40);
+
+  // Правая рука машет 62–94, левая слегка отходит при появлении названия.
+  const waveIn = interpolate(frame, [56, 64, 74, 82], [0, 1, 1, 0], clamp);
+  const armR = waveIn * (130 + Math.sin(frame / 2.2) * 18);
+  const armL = interpolate(frame, [104, 124], [0, 12], clamp);
 
   return (
     <AbsoluteFill style={{ background: `linear-gradient(135deg, ${C.orangeA}, ${C.orangeB})` }}>
@@ -42,16 +47,16 @@ export const Intro: React.FC = () => {
             transformOrigin: "50% 100%",
           }}
         >
-          <Mascot size={640} blink={blink} mouthOpen={mouth} tilt={tilt} squashY={squash} />
+          <Mascot size={640} blink={blink} mouthOpen={mouth} tilt={tilt} squashY={squash} armR={armR} armL={armL} />
         </div>
       )}
       <Sequence from={45} durationInFrames={45}>
         <S2 x={1270} y={290} />
       </Sequence>
-      <Sequence from={90} durationInFrames={90}>
+      <Sequence from={100} durationInFrames={80}>
         <S3 />
       </Sequence>
-      <Sequence from={150} durationInFrames={30}>
+      <Sequence from={152} durationInFrames={30}>
         <S4 text={SLOGAN} />
       </Sequence>
     </AbsoluteFill>

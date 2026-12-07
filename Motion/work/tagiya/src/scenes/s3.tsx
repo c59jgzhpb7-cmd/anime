@@ -36,6 +36,6 @@ const Word: React.FC<{ text: string; color: string; delay: number; size: number 
 export const S3: React.FC = () => (
   <AbsoluteFill style={{ left: 880, top: 200 }}>
     <Word text="ТАҚИЯ" color={C.white} delay={0} size={250} />
-    <Word text="ШЕ?" color={C.gold} delay={16} size={250} />
+    <Word text="ШЕ?" color={C.gold} delay={14} size={250} />
   </AbsoluteFill>
 );
