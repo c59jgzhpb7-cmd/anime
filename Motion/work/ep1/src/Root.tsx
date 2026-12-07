@@ -13,7 +13,14 @@ const FontTest:React.FC=()=><FontGate><AbsoluteFill style={{background:C.bg,just
   <div style={{fontSize:110,fontWeight:800}}>АҚЫРЗАМАН · механигімін</div>
   <div style={{fontSize:110,fontWeight:400}}>жақындамаңдар! Жалғасы…</div>
 </AbsoluteFill></FontGate>;
+const Thumb:React.FC=()=><FontGate><AbsoluteFill style={{background:'#000'}}>
+  <Sequence from={-250}><S6/></Sequence>
+  <AbsoluteFill style={{background:'linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.35) 40%,transparent 60%)'}}/>
+  <div style={{position:'absolute',left:70,top:170,fontSize:170,fontWeight:900,lineHeight:.95,color:C.white,letterSpacing:'.02em',textShadow:'0 0 50px rgba(229,37,29,.7),0 8px 30px #000'}}>АҚЫР<br/>ЗАМАН</div>
+  <div style={{position:'absolute',right:90,bottom:30,fontSize:380,fontWeight:900,lineHeight:1,color:C.red,textShadow:'0 0 60px rgba(229,37,29,.8),0 8px 30px #000'}}>1</div>
+</AbsoluteFill></FontGate>;
 export const Root:React.FC=()=><>
+  <Composition id="Thumb" component={Thumb} durationInFrames={1} fps={30} width={1920} height={1080}/>
   <Composition id="Ep1" component={Ep} durationInFrames={1740} fps={30} width={1920} height={1080}/>
   <Composition id="FontTest" component={FontTest} durationInFrames={30} fps={30} width={1920} height={1080}/>
 </>;
