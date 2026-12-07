@@ -57,7 +57,6 @@ export const S13: React.FC = () => {
         {!stopped && [0, 1, 2].map(i => <line key={i} x1={sx - 260 - i * 30} y1={sy - 10 + i * 24} x2={sx - 90} y2={sy - 4 + i * 20} stroke="#fff" strokeWidth="6" opacity=".6" />)}
         <circle cx={sx + 20} cy={sy - 50} r={stopped ? 6 : 0} fill="#fff" opacity=".7" />
         <Mascot x={1000} y={310 + (stopped ? Math.sin(f / 4) * 3 : 0)} s={0.6} mood="wow" armL={50} armR={-50} /></Svg>
-      <Fade from={6}><Sub t="Ананың тәпішкесі маңдайыңа жеті сантиметр қалғанда тоқтап қалды." /></Fade>
     </AbsoluteFill>
   );
 };
@@ -69,7 +68,7 @@ export const S2: React.FC<{text?: string; rot0: number; pulse?: boolean}> = ({te
     <AbsoluteFill>
       <Svg><rect width="1920" height="1080" fill="#0F1A33" /><circle cx="960" cy="470" r={620 * (0.6 + 0.4 * pop)} fill="#1E3A8A" opacity=".45" />
         <circle cx="960" cy="470" r={430 + Math.sin(f / 10) * 12} fill="none" stroke={C.gold} strokeWidth="3" opacity=".35" /></Svg>
-      <AbsoluteFill style={{transform: `scale(${0.4 + 0.6 * pop})`, transformOrigin: "50% 42%"}}><Watch3D rot={rot0 + f * 0.012} tilt={0.2 + Math.sin(f / 18) * 0.12} /></AbsoluteFill>
+      <AbsoluteFill style={{transform: `scale(${0.4 + 0.6 * pop})`, transformOrigin: "50% 42%"}}><Watch3D rot={rot0 + Math.sin(f / 22) * 0.55} tilt={0.2 + Math.sin(f / 18) * 0.12} /></AbsoluteFill>
       {text && <Fade from={8}><Sub t={text} /></Fade>}
       {pulse && <svg width="1920" height="1080" style={{position: "absolute", inset: 0}}><circle cx="960" cy="150" r={50 + (f % 30) * 3} fill="none" stroke="#F6B330" strokeWidth="6" opacity={1 - (f % 30) / 30} /></svg>}
     </AbsoluteFill>
