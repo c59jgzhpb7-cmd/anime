@@ -48,7 +48,7 @@ export const Mascot: React.FC<Props> = ({
       {/* голова */}
       <circle cx="0" cy="0" r="150" fill={C.cream} />
       {/* тақия: посажена выше, на макушку */}
-      <g transform="translate(0,-26)">
+      <g transform="translate(0,-48)">
       <path d="M-112 -62 Q0 -210 112 -62 Z" fill={C.blue} />
       <rect x="-118" y="-74" width="236" height="22" rx="11" fill={C.gold} />
       <circle cx="0" cy="-158" r="13" fill={C.gold} />
