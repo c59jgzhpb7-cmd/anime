@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="content">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<path data-pptx-role="decoration" id="decor" d="M1280 0 L1280 190 A190 190 0 0 1 1090 0 Z" fill="#E8EEF6" />
+<g id="head" data-pptx-bounds="64 56 1000 90" font-weight="bold">
+  <text id="tag" font-size="18" fill="#3B5B8C" letter-spacing="2" x="64" y="74">5 · КОММУНИКАЦИЯ АРНАЛАРЫ</text>
+  <text id="title" font-size="40" fill="#1F3A5F" font-family="Trebuchet MS" x="64" y="124">Арнаны қалай таңдаймыз?</text>
+</g>
+<g id="crit" data-pptx-bounds="64 160 600 360">
+  <text id="cr-h" font-size="30" font-weight="bold" font-family="Trebuchet MS" fill="#1F3A5F" x="64" y="196">Таңдау критерийлері</text>
+  <circle cx="84" cy="242" r="18" fill="#1F3A5F" />
+  
+  <g transform="translate(72, 230)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" />
+  </g>
+  <text id="cri0" font-size="24" fill="#1B2A41" x="124" y="250">Аудитория қай арнаны қолданады</text>
+  <circle cx="84" cy="302" r="18" fill="#1F3A5F" />
+  
+  <g transform="translate(72, 290)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" />
+  </g>
+  <text id="cri1" font-size="24" fill="#1B2A41" x="124" y="310">Хабарламаның күрделілігі</text>
+  <circle cx="84" cy="362" r="18" fill="#1F3A5F" />
+  
+  <g transform="translate(72, 350)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" />
+  </g>
+  <text id="cri2" font-size="24" fill="#1B2A41" x="124" y="370">Жылдамдық пен шұғылдық</text>
+  <circle cx="84" cy="422" r="18" fill="#1F3A5F" />
+  
+  <g transform="translate(72, 410)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" />
+  </g>
+  <text id="cri3" font-size="24" fill="#1B2A41" x="124" y="430">Бюджет және ресурс</text>
+  <circle cx="84" cy="482" r="18" fill="#1F3A5F" />
+  
+  <g transform="translate(72, 470)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" />
+  </g>
+  <text id="cri4" font-size="24" fill="#1B2A41" x="124" y="490">Кері байланыс қажеттілігі</text>
+</g>
+<g id="tk" data-pptx-bounds="64 556 580 100">
+  <rect x="64" y="556" width="580" height="100" rx="20" fill="#1F3A5F" />
+  <text fill="#FFFFFF" font-size="24" id="tk-t" x="92" y="600">Арна хабарламаға сай емес болса, мазмұн</text><text fill="#FFFFFF" font-size="24" id="tk-t-line-2" x="92" y="634">жоғалады.</text></g>
+<g id="rich" data-pptx-bounds="700 160 516 510">
+  <text id="rh-h" font-size="18" font-weight="bold" fill="#3B5B8C" x="700" y="180">АРНА БАЙЛЫҒЫ (ДАФТ, ЛЕНГЕЛ, 1986)</text>
+  <rect x="700" y="204" width="516" height="60" rx="14" fill="#1F3A5F" />
+  <text id="rk0" font-size="24" font-weight="bold" fill="#FFFFFF" x="720" y="242">Бетпе-бет</text>
+  <rect x="700" y="280" width="452" height="60" rx="14" fill="#3B5B8C" />
+  <text id="rk1" font-size="24" font-weight="bold" fill="#FFFFFF" x="720" y="318">Бейне қоңырау</text>
+  <rect x="700" y="356" width="388" height="60" rx="14" fill="#9DB4D6" />
+  <text id="rk2" font-size="24" font-weight="bold" fill="#1F3A5F" x="720" y="394">Телефон</text>
+  <rect x="700" y="432" width="324" height="60" rx="14" fill="#C9D6E8" />
+  <text id="rk3" font-size="24" font-weight="bold" fill="#1F3A5F" x="720" y="470">Электрондық пошта</text>
+  <rect x="700" y="508" width="260" height="60" rx="14" fill="#E8EEF6" />
+  <text id="rk4" font-size="24" font-weight="bold" fill="#1F3A5F" x="720" y="546">Ақпарат тақтасы</text>
+  <text fill="#5B6B82" font-size="18" id="rk-n" x="700" y="606">Күрделі, екіұшты хабарлама — бай арна; қарапайым</text><text fill="#5B6B82" font-size="18" id="rk-n-line-2" x="700" y="628">жаппай ақпарат — жеңіл арна.</text></g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#5B6B82" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">17</text>
+</g>
+</svg>

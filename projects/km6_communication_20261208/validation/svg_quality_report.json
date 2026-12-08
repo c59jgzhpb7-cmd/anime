@@ -1,0 +1,1257 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "/home/user/anime/projects/km6_communication_20261208",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "dcc6dc496d927e0e17e52bf10676b22fefc0f50735b8be1bfb796eddd4c6b7b5",
+    "file_count": 18,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "95a06150f77128b8e9b828a9ccb7543a895888cc7865db0d9974719c85959b49"
+      },
+      {
+        "file": "02_agenda.svg",
+        "sha256": "097bc67db9e5960481cbc3b8e7dec227b4ac79e875be8736eb1385eec27b86c0"
+      },
+      {
+        "file": "03_concept.svg",
+        "sha256": "1ca5d8be42cc7c177333bba29ae6164362bf8bda7ebc8aabbf8e231e602cc0b0"
+      },
+      {
+        "file": "04_goals.svg",
+        "sha256": "22685c8f390397eb37c26809ef9b057ca2cf5ac94cf6d4b3648a10ff99d20c3e"
+      },
+      {
+        "file": "05_types.svg",
+        "sha256": "d2e4149b3aa8f489dcf540b5e24b4e5dcf2095ebaa7b6582cf96d65fa6b24280"
+      },
+      {
+        "file": "06_forms.svg",
+        "sha256": "61d0a46655b6d8edfcd37a9ae6a496ecfc1adacf1caacdf28785bf823ad99e58"
+      },
+      {
+        "file": "07_stages.svg",
+        "sha256": "c46422811cc9323d5ca4afe78b456b6808a9f7211db2141e08c299f7f6302f0d"
+      },
+      {
+        "file": "08_process.svg",
+        "sha256": "334d698e86dc9032894bea60cad82a26e03133dea23fbb89a1eba70c1d2cf727"
+      },
+      {
+        "file": "09_evaluation.svg",
+        "sha256": "f8d20335cabc68103472eedecfc412162a565c17197caa5c90a0835e3e0a4c36"
+      },
+      {
+        "file": "10_audience.svg",
+        "sha256": "07771b2fdd9e6c0fbd428b55809a274ff7e77dfd3b16e8c4a1f42ced19d08aab"
+      },
+      {
+        "file": "11_segmentation.svg",
+        "sha256": "33923f12bd3944ad7cbf227b252133d0a22a983089ce0696072c991463cdebac"
+      },
+      {
+        "file": "12_matrix.svg",
+        "sha256": "f2df27adef78da64a70c3482c58ec5b52f58c8dd16c7f268e978d862ea482c58"
+      },
+      {
+        "file": "13_strategy.svg",
+        "sha256": "2c4a900f603656ae49761d0fe54fa2ffcf566d05afe13bfb253756eb290ba8be"
+      },
+      {
+        "file": "14_aida.svg",
+        "sha256": "01f32ad45380974a369ee88e78ef851bac2a2d45d0650e2af7d7c67da7497772"
+      },
+      {
+        "file": "15_requirements.svg",
+        "sha256": "9acc87f3515582810dbd86a4efe85b59670f8444b763e9f4cd608be0d9a473d5"
+      },
+      {
+        "file": "16_channels.svg",
+        "sha256": "f8ecedad4b3721d3a1fb2024f99831f043c83f17f27376b3415b562f1b3a4b23"
+      },
+      {
+        "file": "17_selection.svg",
+        "sha256": "1919a03664ad3bed770246a6599c9f9f6009b08bbefaca61593699f8f726bc3e"
+      },
+      {
+        "file": "18_closing.svg",
+        "sha256": "b9cebd9b0bd8e6ee9e5d7b69970cdff19275f802a73fc3be37966f188b129ae6"
+      }
+    ]
+  },
+  "summary": {
+    "total": 18,
+    "passed": 18,
+    "warnings": 0,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 0,
+      "issues": []
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#2B4C7A": [
+        "01_cover.svg",
+        "02_agenda.svg",
+        "18_closing.svg"
+      ]
+    },
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 18,
+    "totals": {
+      "text_elements": 320,
+      "image_placements": 0,
+      "icons": 40,
+      "svg_geometry_elements": 212,
+      "preset_shapes": 0,
+      "page_frame_elements": 40,
+      "marker_uses": 9,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 0,
+      "icons": 11,
+      "presets": 0,
+      "charts": 0,
+      "tables": 0,
+      "formulas": 0,
+      "inline_emphasis_runs": 0,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 16,
+    "geometry_elements": {
+      "circle": 98,
+      "ellipse": 0,
+      "line": 9,
+      "path": 16,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 89
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 0
+    },
+    "image_page_max_frame_share_range": []
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "projects/km6_communication_20261208/svg_output/01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 5,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 2,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 5,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 5,
+        "tspan_elements": 2,
+        "contextual_values": {
+          "colors": [
+            "#2B4C7A"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "95a06150f77128b8e9b828a9ccb7543a895888cc7865db0d9974719c85959b49"
+    },
+    {
+      "file": "02_agenda.svg",
+      "path": "projects/km6_communication_20261208/svg_output/02_agenda.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 6,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#2B4C7A"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "097bc67db9e5960481cbc3b8e7dec227b4ac79e875be8736eb1385eec27b86c0"
+    },
+    {
+      "file": "03_concept.svg",
+      "path": "projects/km6_communication_20261208/svg_output/03_concept.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 4
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "1ca5d8be42cc7c177333bba29ae6164362bf8bda7ebc8aabbf8e231e602cc0b0"
+    },
+    {
+      "file": "04_goals.svg",
+      "path": "projects/km6_communication_20261208/svg_output/04_goals.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 5,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 9
+      },
+      "passed": true,
+      "source_sha256": "22685c8f390397eb37c26809ef9b057ca2cf5ac94cf6d4b3648a10ff99d20c3e"
+    },
+    {
+      "file": "05_types.svg",
+      "path": "projects/km6_communication_20261208/svg_output/05_types.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 12,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 4,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 4,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 12,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "d2e4149b3aa8f489dcf540b5e24b4e5dcf2095ebaa7b6582cf96d65fa6b24280"
+    },
+    {
+      "file": "06_forms.svg",
+      "path": "projects/km6_communication_20261208/svg_output/06_forms.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 8,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 10,
+              "circle": 8,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 4
+      },
+      "passed": true,
+      "source_sha256": "61d0a46655b6d8edfcd37a9ae6a496ecfc1adacf1caacdf28785bf823ad99e58"
+    },
+    {
+      "file": "07_stages.svg",
+      "path": "projects/km6_communication_20261208/svg_output/07_stages.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 23,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 6,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 5
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 23,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "c46422811cc9323d5ca4afe78b456b6808a9f7211db2141e08c299f7f6302f0d"
+    },
+    {
+      "file": "08_process.svg",
+      "path": "projects/km6_communication_20261208/svg_output/08_process.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 29,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 8,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 29,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "334d698e86dc9032894bea60cad82a26e03133dea23fbb89a1eba70c1d2cf727"
+    },
+    {
+      "file": "09_evaluation.svg",
+      "path": "projects/km6_communication_20261208/svg_output/09_evaluation.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 3,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "f8d20335cabc68103472eedecfc412162a565c17197caa5c90a0835e3e0a4c36"
+    },
+    {
+      "file": "10_audience.svg",
+      "path": "projects/km6_communication_20261208/svg_output/10_audience.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 15,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 4,
+              "circle": 8,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "07771b2fdd9e6c0fbd428b55809a274ff7e77dfd3b16e8c4a1f42ced19d08aab"
+    },
+    {
+      "file": "11_segmentation.svg",
+      "path": "projects/km6_communication_20261208/svg_output/11_segmentation.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 4,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 4,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 8
+      },
+      "passed": true,
+      "source_sha256": "33923f12bd3944ad7cbf227b252133d0a22a983089ce0696072c991463cdebac"
+    },
+    {
+      "file": "12_matrix.svg",
+      "path": "projects/km6_communication_20261208/svg_output/12_matrix.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 22,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 3,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 22,
+        "tspan_elements": 7
+      },
+      "passed": true,
+      "source_sha256": "f2df27adef78da64a70c3482c58ec5b52f58c8dd16c7f268e978d862ea482c58"
+    },
+    {
+      "file": "13_strategy.svg",
+      "path": "projects/km6_communication_20261208/svg_output/13_strategy.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 6,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 6,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "2c4a900f603656ae49761d0fe54fa2ffcf566d05afe13bfb253756eb290ba8be"
+    },
+    {
+      "file": "14_aida.svg",
+      "path": "projects/km6_communication_20261208/svg_output/14_aida.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "01f32ad45380974a369ee88e78ef851bac2a2d45d0650e2af7d7c67da7497772"
+    },
+    {
+      "file": "15_requirements.svg",
+      "path": "projects/km6_communication_20261208/svg_output/15_requirements.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 28,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 10,
+              "circle": 7,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 28,
+        "tspan_elements": 6
+      },
+      "passed": true,
+      "source_sha256": "9acc87f3515582810dbd86a4efe85b59670f8444b763e9f4cd608be0d9a473d5"
+    },
+    {
+      "file": "16_channels.svg",
+      "path": "projects/km6_communication_20261208/svg_output/16_channels.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 4,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 16,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "f8ecedad4b3721d3a1fb2024f99831f043c83f17f27376b3415b562f1b3a4b23"
+    },
+    {
+      "file": "17_selection.svg",
+      "path": "projects/km6_communication_20261208/svg_output/17_selection.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 5,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 5,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "1919a03664ad3bed770246a6599c9f9f6009b08bbefaca61593699f8f726bc3e"
+    },
+    {
+      "file": "18_closing.svg",
+      "path": "projects/km6_communication_20261208/svg_output/18_closing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 16,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 1,
+              "circle": 7,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Calibri",
+          "Trebuchet MS"
+        ],
+        "text_elements": 16,
+        "tspan_elements": 6,
+        "contextual_values": {
+          "colors": [
+            "#2B4C7A"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "b9cebd9b0bd8e6ee9e5d7b69970cdff19275f802a73fc3be37966f188b129ae6"
+    }
+  ]
+}

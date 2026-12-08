@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="content">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<path data-pptx-role="decoration" id="decor" d="M1280 0 L1280 190 A190 190 0 0 1 1090 0 Z" fill="#E8EEF6" />
+<g id="head" data-pptx-bounds="64 56 1000 90" font-weight="bold">
+  <text id="tag" font-size="18" fill="#3B5B8C" letter-spacing="2" x="64" y="74">3 · МАҚСАТТЫ АУДИТОРИЯ</text>
+  <text id="title" font-size="40" fill="#1F3A5F" font-family="Trebuchet MS" x="64" y="124">Ықпал мен мүдде матрицасы</text>
+</g>
+<g id="mx" data-pptx-bounds="150 160 616 396">
+  <rect x="150" y="160" width="300" height="190" rx="16" fill="#9DB4D6" />
+  <text id="mc00" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="300" y="220">Қанағаттандыру</text>
+  <text id="md00" font-size="18" fill="#1F3A5F" text-anchor="middle" x="300" y="260">билік жоғары, мүдде төмен:<tspan x="300" dy="24">ақпаратты жиі бермеу</tspan></text>
+  <rect x="466" y="160" width="300" height="190" rx="16" fill="#1F3A5F" />
+  <text id="mc10" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="middle" x="616" y="220">Тығыз жұмыс</text>
+  <text id="md10" font-size="18" fill="#FFFFFF" text-anchor="middle" x="616" y="260">билік те, мүдде де жоғары:<tspan x="616" dy="24">бірлесіп шешім қабылдау</tspan></text>
+  <rect x="150" y="366" width="300" height="190" rx="16" fill="#E8EEF6" />
+  <text id="mc01" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="300" y="426">Бақылау</text>
+  <text id="md01" font-size="18" fill="#1F3A5F" text-anchor="middle" x="300" y="466">билік те, мүдде де төмен: ең<tspan x="300" dy="24">аз күш жұмсау</tspan></text>
+  <rect x="466" y="366" width="300" height="190" rx="16" fill="#3B5B8C" />
+  <text id="mc11" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="middle" x="616" y="426">Хабардар ету</text>
+  <text id="md11" font-size="18" fill="#FFFFFF" text-anchor="middle" x="616" y="466">мүдде жоғары, билік төмен:<tspan x="616" dy="24">тұрақты ақпарат</tspan></text>
+</g>
+<g id="ax-y" data-pptx-bounds="64 170 84 28">
+  <text id="ax-yt" font-size="18" font-weight="bold" fill="#3B5B8C" x="64" y="190">↑ БИЛІК</text>
+</g>
+<g id="ax-x" data-pptx-bounds="398 566 120 30">
+  <text id="ax-xt" font-size="18" font-weight="bold" fill="#3B5B8C" text-anchor="middle" x="458" y="588">МҮДДЕ →</text>
+</g>
+<g id="how" data-pptx-bounds="820 160 396 452">
+  <text id="hw-h" font-size="30" font-weight="bold" font-family="Trebuchet MS" fill="#1F3A5F" x="820" y="196">Қалай қолданамыз?</text>
+  <circle cx="840" cy="270" r="22" fill="#1F3A5F" /><text id="hn1" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="840" y="278">1</text>
+  <text id="ht1" font-size="24" fill="#1B2A41" x="886" y="266">Тараптарды анықтап,<tspan x="886" dy="32">тізімдейміз</tspan></text>
+  <circle cx="840" cy="374" r="22" fill="#1F3A5F" /><text id="hn2" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="840" y="382">2</text>
+  <text id="ht2" font-size="24" fill="#1B2A41" x="886" y="370">Билік пен мүдде бойынша<tspan x="886" dy="32">орналастырамыз</tspan></text>
+  <circle cx="840" cy="478" r="22" fill="#1F3A5F" /><text id="hn3" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="840" y="486">3</text>
+  <text id="ht3" font-size="24" fill="#1B2A41" x="886" y="474">Әр шаршыға арна мен<tspan x="886" dy="32">жиілікті таңдаймыз</tspan></text>
+  <text id="hw-s" font-size="18" fill="#5B6B82" x="820" y="600">Мендолоу матрицасы (А. Мендолоу, 1991)</text>
+</g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#5B6B82" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">12</text>
+</g>
+</svg>

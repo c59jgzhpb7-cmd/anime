@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="cover">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C"/></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background"/>
+<rect data-pptx-role="decoration" id="deco1" x="0" y="0" width="460" height="720" rx="0" fill="#1F3A5F"/>
+<circle data-pptx-role="decoration" id="deco2" cx="300" cy="360" r="250" fill="#2B4C7A"/>
+<circle data-pptx-role="decoration" id="deco3" cx="300" cy="360" r="200" fill="#1F3A5F" stroke="#9DB4D6" stroke-width="2"/>
+<g id="left" data-pptx-bounds="100 300 400 120">
+  <text id="km" font-size="64" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="300" y="382">КМ6</text>
+</g>
+<path data-pptx-role="decoration" id="cdecor" d="M0 720 L0 520 A200 200 0 0 1 200 720 Z" fill="#3B5B8C"/>
+<g id="ctag" data-pptx-bounds="640 200 500 40">
+  <text id="c-tag" font-size="18" font-weight="bold" letter-spacing="3" fill="#3B5B8C" x="640" y="226">ПРЕЗЕНТАЦИЯ</text>
+</g>
+<g id="ctitle" data-pptx-bounds="640 240 600 160">
+  <text id="c-title" font-size="64" fill="#1F3A5F" font-family="Trebuchet MS" font-weight="bold" x="640" y="300">Басқарудағы<tspan x="640" dy="76">коммуникация</tspan></text>
+</g>
+<g id="csub" data-pptx-bounds="640 400 560 90">
+  <text id="c-sub" font-size="24" fill="#5B6B82" x="640" y="432">Компания коммуникациясы: ұғым, жоспарлау,<tspan x="640" dy="34">аудитория, стратегия және арналар</tspan></text>
+</g>
+<g id="cpill" data-pptx-bounds="640 540 300 52">
+  <rect x="640" y="540" width="300" height="52" rx="26" fill="#1F3A5F"/>
+  <text id="c-pill" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="790" y="574">КМ6 · Бейсенбі</text>
+</g>
+</svg>

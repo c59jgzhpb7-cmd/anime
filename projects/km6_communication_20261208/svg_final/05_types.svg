@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="content">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<path data-pptx-role="decoration" id="decor" d="M1280 0 L1280 190 A190 190 0 0 1 1090 0 Z" fill="#E8EEF6" />
+<g id="head" data-pptx-bounds="64 56 1000 90" font-weight="bold">
+  <text id="tag" font-size="18" fill="#3B5B8C" letter-spacing="2" x="64" y="74">1 · КОММУНИКАЦИЯ ҰҒЫМЫ</text>
+  <text id="title" font-size="40" fill="#1F3A5F" font-family="Trebuchet MS" x="64" y="124">Коммуникация түрлері</text>
+</g>
+<g id="card1" data-pptx-bounds="64 160 560 232">
+  <rect x="64" y="160" width="560" height="232" rx="20" fill="#E8EEF6" />
+  <circle cx="132" cy="276" r="44" fill="#1F3A5F" />
+  
+  <g transform="translate(112, 256) scale(1.66667)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+    <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+  </g>
+  <text id="ch1" font-size="24" fill="#1F3A5F" font-weight="bold" x="200" y="220">Ішкі және сыртқы</text>
+  <text fill="#1B2A41" font-size="24" id="cd1" x="200" y="264">Қызметкерлер мен басшылар</text><text fill="#1B2A41" font-size="24" id="cd1-line-2" x="200" y="296">арасында; ұйымнан тыс клиент,</text><text fill="#1B2A41" font-size="24" id="cd1-line-3" x="200" y="328">БАҚ, мемлекетпен</text></g>
+<g id="card2" data-pptx-bounds="652 160 560 232">
+  <rect x="652" y="160" width="560" height="232" rx="20" fill="#E8EEF6" />
+  <circle cx="720" cy="276" r="44" fill="#1F3A5F" />
+  
+  <g transform="translate(700, 256) scale(1.66667)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M3 17a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2l0 -2" />
+    <path d="M15 17a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2l0 -2" />
+    <path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2l0 -2" />
+    <path d="M6 15v-1a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v1" />
+    <path d="M12 9l0 3" />
+  </g>
+  <text id="ch2" font-size="24" fill="#1F3A5F" font-weight="bold" x="788" y="220">Тік және көлденең</text>
+  <text fill="#1B2A41" font-size="24" id="cd2" x="788" y="264">Жоғарыдан төмен, төменнен</text><text fill="#1B2A41" font-size="24" id="cd2-line-2" x="788" y="296">жоғары және бөлімдер</text><text fill="#1B2A41" font-size="24" id="cd2-line-3" x="788" y="328">арасындағы ағын</text></g>
+<g id="card3" data-pptx-bounds="64 408 560 232">
+  <rect x="64" y="408" width="560" height="232" rx="20" fill="#E8EEF6" />
+  <circle cx="132" cy="524" r="44" fill="#1F3A5F" />
+  
+  <g transform="translate(112, 504) scale(1.66667)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+  </g>
+  <text id="ch3" font-size="24" fill="#1F3A5F" font-weight="bold" x="200" y="468">Ресми және бейресми</text>
+  <text fill="#1B2A41" font-size="24" id="cd3" x="200" y="512">Бұйрық, есеп — ресми.</text><text fill="#1B2A41" font-size="24" id="cd3-line-2" x="200" y="544">«Жүзімдік» (grapevine) —</text><text fill="#1B2A41" font-size="24" id="cd3-line-3" x="200" y="576">бейресми, бірақ өте жылдам</text></g>
+<g id="card4" data-pptx-bounds="652 408 560 232">
+  <rect x="652" y="408" width="560" height="232" rx="20" fill="#E8EEF6" />
+  <circle cx="720" cy="524" r="44" fill="#1F3A5F" />
+  
+  <g transform="translate(700, 504) scale(1.66667)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M15.5 13a3.5 3.5 0 0 0 -3.5 3.5v1a3.5 3.5 0 0 0 7 0v-1.8" />
+    <path d="M8.5 13a3.5 3.5 0 0 1 3.5 3.5v1a3.5 3.5 0 0 1 -7 0v-1.8" />
+    <path d="M17.5 16a3.5 3.5 0 0 0 0 -7h-.5" />
+    <path d="M19 9.3v-2.8a3.5 3.5 0 0 0 -7 0" />
+    <path d="M6.5 16a3.5 3.5 0 0 1 0 -7h.5" />
+    <path d="M5 9.3v-2.8a3.5 3.5 0 0 1 7 0v10" />
+  </g>
+  <text id="ch4" font-size="24" fill="#1F3A5F" font-weight="bold" x="788" y="468">Вербалды және бейвербалды</text>
+  <text fill="#1B2A41" font-size="24" id="cd4" x="788" y="512">Сөз бен жазба, сондай-ақ дене</text><text fill="#1B2A41" font-size="24" id="cd4-line-2" x="788" y="544">тілі, ым-ишара, интонация</text></g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#5B6B82" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">5</text>
+</g>
+</svg>

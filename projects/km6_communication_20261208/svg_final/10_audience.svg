@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="content">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<path data-pptx-role="decoration" id="decor" d="M1280 0 L1280 190 A190 190 0 0 1 1090 0 Z" fill="#E8EEF6" />
+<g id="head" data-pptx-bounds="64 56 1000 90" font-weight="bold">
+  <text id="tag" font-size="18" fill="#3B5B8C" letter-spacing="2" x="64" y="74">3 · МАҚСАТТЫ АУДИТОРИЯ</text>
+  <text id="title" font-size="40" fill="#1F3A5F" font-family="Trebuchet MS" x="64" y="124">Мақсатты аудитория</text>
+</g>
+<g id="int" data-pptx-bounds="64 160 560 330">
+  <rect x="64" y="160" width="560" height="330" rx="20" fill="#1F3A5F" />
+  
+  <g transform="translate(96, 186) scale(1.83333)" fill="none" stroke="#9DB4D6" stroke-width="2">
+    <path d="M3 21l18 0" />
+    <path d="M9 8l1 0" />
+    <path d="M9 12l1 0" />
+    <path d="M9 16l1 0" />
+    <path d="M14 8l1 0" />
+    <path d="M14 12l1 0" />
+    <path d="M14 16l1 0" />
+    <path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16" />
+  </g>
+  <text id="int-h" font-size="30" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" x="156" y="222">Ішкі аудитория</text>
+  <circle cx="100" cy="292" r="6" fill="#9DB4D6" />
+  <text id="in0" font-size="24" fill="#FFFFFF" x="124" y="300">Қызметкерлер мен жаңа мамандар</text>
+  <circle cx="100" cy="346" r="6" fill="#9DB4D6" />
+  <text id="in1" font-size="24" fill="#FFFFFF" x="124" y="354">Басшылық пен менеджмент</text>
+  <circle cx="100" cy="400" r="6" fill="#9DB4D6" />
+  <text id="in2" font-size="24" fill="#FFFFFF" x="124" y="408">Меншік иелері, акционерлер</text>
+  <circle cx="100" cy="454" r="6" fill="#9DB4D6" />
+  <text id="in3" font-size="24" fill="#FFFFFF" x="124" y="462">Кәсіподақ, жұмыс топтары</text>
+</g>
+<g id="ext" data-pptx-bounds="656 160 560 330">
+  <rect x="656" y="160" width="560" height="330" rx="20" fill="#E8EEF6" />
+  
+  <g transform="translate(688, 186) scale(1.83333)" fill="none" stroke="#1F3A5F" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M3.6 9h16.8" />
+    <path d="M3.6 15h16.8" />
+    <path d="M11.5 3a17 17 0 0 0 0 18" />
+    <path d="M12.5 3a17 17 0 0 1 0 18" />
+  </g>
+  <text id="ext-h" font-size="30" font-weight="bold" font-family="Trebuchet MS" fill="#1F3A5F" x="748" y="222">Сыртқы аудитория</text>
+  <circle cx="692" cy="292" r="6" fill="#3B5B8C" />
+  <text id="ex0" font-size="24" fill="#1B2A41" x="716" y="300">Клиенттер мен тұтынушылар</text>
+  <circle cx="692" cy="346" r="6" fill="#3B5B8C" />
+  <text id="ex1" font-size="24" fill="#1B2A41" x="716" y="354">Серіктестер, жеткізушілер</text>
+  <circle cx="692" cy="400" r="6" fill="#3B5B8C" />
+  <text id="ex2" font-size="24" fill="#1B2A41" x="716" y="408">БАҚ және қоғамдық пікір</text>
+  <circle cx="692" cy="454" r="6" fill="#3B5B8C" />
+  <text id="ex3" font-size="24" fill="#1B2A41" x="716" y="462">Мемлекеттік органдар</text>
+</g>
+<g id="frm" data-pptx-bounds="64 520 1152 130">
+  <rect x="64" y="520" width="1152" height="130" rx="20" fill="#C9D6E8" />
+  
+  <g transform="translate(92, 560) scale(1.83333)" fill="none" stroke="#1F3A5F" stroke-width="2">
+    <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" />
+    <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3" />
+    <path d="M9.7 17l4.6 0" />
+  </g>
+  <text fill="#1B2A41" font-size="24" id="frm-t" x="160" y="566">Стейкхолдер (мүдделі тарап) ұғымын Р. Фримен 1984 жылы енгізді: ұйым</text><text fill="#1B2A41" font-size="24" id="frm-t-line-2" x="160" y="600">қызметіне ықпал ететін немесе одан әсер алатын кез келген тарап.</text></g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#5B6B82" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">10</text>
+</g>
+</svg>

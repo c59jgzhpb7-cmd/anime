@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="content">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<path data-pptx-role="decoration" id="decor" d="M1280 0 L1280 190 A190 190 0 0 1 1090 0 Z" fill="#E8EEF6" />
+<g id="head" data-pptx-bounds="64 56 1000 90" font-weight="bold">
+  <text id="tag" font-size="18" fill="#3B5B8C" letter-spacing="2" x="64" y="74">2 · КАМПАНИЯНЫ ЖОСПАРЛАУ</text>
+  <text id="title" font-size="40" fill="#1F3A5F" font-family="Trebuchet MS" x="64" y="124">Кампанияны жоспарлау кезеңдері</text>
+</g>
+<g id="step1" data-pptx-bounds="70 170 180 320">
+  <circle cx="160" cy="230" r="52" fill="#1F3A5F" />
+  <text id="sn1" font-size="40" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="160" y="244">1</text>
+  <line x1="218" y1="230" x2="294" y2="230" stroke="#3B5B8C" stroke-width="3" marker-end="url(#arr)" />
+  <text id="sh1" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="160" y="328">Талдау</text>
+  <text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd1" x="160" y="392">жағдай, ресурс,</text><text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd1-line-2" x="160" y="414">бәсекелес</text></g>
+<g id="step2" data-pptx-bounds="262 170 180 320">
+  <circle cx="352" cy="230" r="52" fill="#1F3A5F" />
+  <text id="sn2" font-size="40" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="352" y="244">2</text>
+  <line x1="410" y1="230" x2="486" y2="230" stroke="#3B5B8C" stroke-width="3" marker-end="url(#arr)" />
+  <text id="sh2" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="352" y="328">Мақсат қою</text>
+  <text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd2" x="352" y="392">өлшенетін SMART</text><text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd2-line-2" x="352" y="414">мақсат</text></g>
+<g id="step3" data-pptx-bounds="454 170 180 320">
+  <circle cx="544" cy="230" r="52" fill="#1F3A5F" />
+  <text id="sn3" font-size="40" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="544" y="244">3</text>
+  <line x1="602" y1="230" x2="678" y2="230" stroke="#3B5B8C" stroke-width="3" marker-end="url(#arr)" />
+  <text id="sh3" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="544" y="328">Аудитория</text>
+  <text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd3" x="544" y="392">сегмент пен</text><text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd3-line-2" x="544" y="414">қажеттілік</text></g>
+<g id="step4" data-pptx-bounds="646 170 180 320">
+  <circle cx="736" cy="230" r="52" fill="#1F3A5F" />
+  <text id="sn4" font-size="40" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="736" y="244">4</text>
+  <line x1="794" y1="230" x2="870" y2="230" stroke="#3B5B8C" stroke-width="3" marker-end="url(#arr)" />
+  <text id="sh4" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="736" y="328">Стратегия</text>
+  <text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd4" x="736" y="392">негізгі</text><text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd4-line-2" x="736" y="414">хабарлама, тон</text></g>
+<g id="step5" data-pptx-bounds="838 170 180 320">
+  <circle cx="928" cy="230" r="52" fill="#1F3A5F" />
+  <text id="sn5" font-size="40" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="928" y="244">5</text>
+  <line x1="986" y1="230" x2="1062" y2="230" stroke="#3B5B8C" stroke-width="3" marker-end="url(#arr)" />
+  <text text-anchor="middle" fill="#1F3A5F" font-size="24" id="sh5" font-weight="bold" x="928" y="328">Арна мен</text><text text-anchor="middle" fill="#1F3A5F" font-size="24" id="sh5-line-2" font-weight="bold" x="928" y="358">бюджет</text><text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd5" x="928" y="392">құрал, мерзім,</text><text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd5-line-2" x="928" y="414">қаражат</text></g>
+<g id="step6" data-pptx-bounds="1030 170 180 320">
+  <circle cx="1120" cy="230" r="52" fill="#1F3A5F" />
+  <text id="sn6" font-size="40" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="1120" y="244">6</text>
+  <text id="sh6" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="1120" y="328">Іске асыру</text>
+  <text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd6" x="1120" y="392">бақылау және</text><text text-anchor="middle" fill="#5B6B82" font-size="18" id="sd6-line-2" x="1120" y="414">бағалау</text></g>
+<g id="take" data-pptx-bounds="64 540 1152 100">
+  <rect x="64" y="540" width="1152" height="100" rx="20" fill="#E8EEF6" />
+  
+  <g transform="translate(92, 568) scale(1.83333)" fill="none" stroke="#1F3A5F" stroke-width="2">
+    <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" />
+    <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3" />
+    <path d="M9.7 17l4.6 0" />
+  </g>
+  <text fill="#1B2A41" font-size="24" id="take-t" x="160" y="586">Кампания циклді: соңғы кезеңнің нәтижесі келесі кампанияның талдауына</text><text fill="#1B2A41" font-size="24" id="take-t-line-2" x="160" y="620">негіз болады.</text></g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#5B6B82" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">7</text>
+</g>
+</svg>

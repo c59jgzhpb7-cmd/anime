@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="ending">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#1F3A5F" data-pptx-role="background" />
+<circle data-pptx-role="decoration" id="deco1" cx="1280" cy="720" r="230" fill="#2B4C7A" />
+<g id="cl-h" data-pptx-bounds="64 56 600 90" font-weight="bold">
+  <text id="cl-tag" font-size="18" letter-spacing="2" fill="#9DB4D6" x="64" y="74">ҚОРЫТЫНДЫ</text>
+  <text id="cl-t" font-size="40" font-family="Trebuchet MS" fill="#FFFFFF" x="64" y="124">Негізгі тұжырымдар</text>
+</g>
+<g id="tk1" data-pptx-bounds="64 162 660 80">
+  <circle cx="100" cy="196" r="26" fill="#E8EEF6" /><text id="tkn1" font-size="24" font-weight="bold" fill="#1F3A5F" text-anchor="middle" x="100" y="204">1</text>
+  <text id="tkt1" font-size="24" fill="#FFFFFF" x="150" y="190">Коммуникация — басқарудың байланыстырушы<tspan x="150" dy="30">функциясы</tspan></text>
+</g>
+<g id="tk2" data-pptx-bounds="64 258 660 80">
+  <circle cx="100" cy="292" r="26" fill="#E8EEF6" /><text id="tkn2" font-size="24" font-weight="bold" fill="#1F3A5F" text-anchor="middle" x="100" y="300">2</text>
+  <text id="tkt2" font-size="24" fill="#FFFFFF" x="150" y="286">Кампания: талдау → мақсат → іске асыру →<tspan x="150" dy="30">бағалау</tspan></text>
+</g>
+<g id="tk3" data-pptx-bounds="64 354 660 80">
+  <circle cx="100" cy="388" r="26" fill="#E8EEF6" /><text id="tkn3" font-size="24" font-weight="bold" fill="#1F3A5F" text-anchor="middle" x="100" y="396">3</text>
+  <text id="tkt3" font-size="24" fill="#FFFFFF" x="150" y="382">Аудиторияны сегменттеп, ықпал мен мүддені<tspan x="150" dy="30">ескеру</tspan></text>
+</g>
+<g id="tk4" data-pptx-bounds="64 450 660 80">
+  <circle cx="100" cy="484" r="26" fill="#E8EEF6" /><text id="tkn4" font-size="24" font-weight="bold" fill="#1F3A5F" text-anchor="middle" x="100" y="492">4</text>
+  <text id="tkt4" font-size="24" fill="#FFFFFF" x="150" y="478">Хабарлама AIDA мен 7C талаптарына сай болуы<tspan x="150" dy="30">керек</tspan></text>
+</g>
+<g id="tk5" data-pptx-bounds="64 546 660 80">
+  <circle cx="100" cy="580" r="26" fill="#E8EEF6" /><text id="tkn5" font-size="24" font-weight="bold" fill="#1F3A5F" text-anchor="middle" x="100" y="588">5</text>
+  <text id="tkt5" font-size="24" fill="#FFFFFF" x="150" y="574">Арнаны аудитория мен күрделілікке қарай<tspan x="150" dy="30">таңдау</tspan></text>
+</g>
+<g id="thx" data-pptx-bounds="740 160 440 440">
+  <circle cx="960" cy="380" r="190" fill="#E8EEF6" />
+  <text id="thx-t" font-size="30" fill="#1F3A5F" font-family="Trebuchet MS" font-weight="bold" text-anchor="middle" x="960" y="372">Назарларыңызға<tspan x="960" dy="40">рахмет!</tspan></text>
+  <text id="thx-q" font-size="24" fill="#5B6B82" text-anchor="middle" x="960" y="466">Сұрақтарыңыз бар ма?</text>
+</g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#C9D6E8" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">18</text>
+</g>
+</svg>

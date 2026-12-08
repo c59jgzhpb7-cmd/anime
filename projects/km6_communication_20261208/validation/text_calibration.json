@@ -1,0 +1,109 @@
+{
+  "roles": {
+    "body": {
+      "family": "Calibri",
+      "size": 24.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 3.9,
+      "latin_chars_per_100px": 9.7,
+      "caps_chars_per_100px": 8.3,
+      "digits_chars_per_100px": 7.8,
+      "citation_chars_per_100px": 9.3,
+      "script_clusters_per_100px": {
+        "Cyrillic": 7.1
+      },
+      "longest_planned_line": {
+        "px": 1191.4,
+        "slide": "P17",
+        "text": "Дафт, Ленгел 1986: бетпе-бет → бейне қо…"
+      }
+    },
+    "title": {
+      "family": "Trebuchet MS",
+      "size": 40.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 2.4,
+      "latin_chars_per_100px": 5.2,
+      "caps_chars_per_100px": 4.6,
+      "digits_chars_per_100px": 4.5,
+      "citation_chars_per_100px": 5.0,
+      "script_clusters_per_100px": {
+        "Cyrillic": 4.3
+      },
+      "longest_planned_line": {
+        "px": 726.5,
+        "slide": "P11",
+        "text": "Аудиторияны сегменттеу белгілері"
+      }
+    },
+    "subtitle": {
+      "family": "Trebuchet MS",
+      "size": 30.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 3.1,
+      "latin_chars_per_100px": 7.0,
+      "caps_chars_per_100px": 6.1,
+      "digits_chars_per_100px": 6.0,
+      "citation_chars_per_100px": 6.7,
+      "script_clusters_per_100px": {
+        "Cyrillic": 5.7
+      },
+      "longest_planned_line": {
+        "px": 1346.6,
+        "slide": "P11",
+        "text": "Сегменттеу ортақ қажеттілігі бар топқа …"
+      }
+    },
+    "annotation": {
+      "family": "Calibri",
+      "size": 18.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 5.2,
+      "latin_chars_per_100px": 12.9,
+      "caps_chars_per_100px": 11.1,
+      "digits_chars_per_100px": 10.3,
+      "citation_chars_per_100px": 12.4,
+      "script_clusters_per_100px": {
+        "Cyrillic": 9.5
+      },
+      "longest_planned_line": null
+    },
+    "display": {
+      "family": "Calibri",
+      "size": 64.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 1.5,
+      "latin_chars_per_100px": 3.6,
+      "caps_chars_per_100px": 3.1,
+      "digits_chars_per_100px": 2.9,
+      "citation_chars_per_100px": 3.5,
+      "script_clusters_per_100px": {
+        "Cyrillic": 2.7
+      },
+      "longest_planned_line": null
+    },
+    "footnote": {
+      "family": "Calibri",
+      "size": 14.0,
+      "weight": "normal",
+      "cjk_chars_per_100px": 6.7,
+      "latin_chars_per_100px": 16.6,
+      "caps_chars_per_100px": 14.2,
+      "digits_chars_per_100px": 13.3,
+      "citation_chars_per_100px": 15.9,
+      "script_clusters_per_100px": {
+        "Cyrillic": 12.2
+      },
+      "longest_planned_line": null
+    }
+  },
+  "script_samples": {
+    "Cyrillic": "БасқарудағыкоммуникацияЖоспарКоммуникаци"
+  },
+  "source": "spec_lock.md",
+  "generated_at": "2026-12-08T11:51:03Z",
+  "notes": [
+    "role display (64px, at least twice body) has no display_family and uses body_family; declare display_family if it is display type",
+    "every role is measured at normal weight; recalibrate a role realized as bold deck-wide with --role NAME:FAMILY:SIZE:bold: bold widens Latin and digits about 7%, while the bundled advance table gives CJK one width for both weights"
+  ]
+}

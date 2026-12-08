@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="content">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<path data-pptx-role="decoration" id="decor" d="M1280 0 L1280 190 A190 190 0 0 1 1090 0 Z" fill="#E8EEF6" />
+<g id="head" data-pptx-bounds="64 56 1000 90" font-weight="bold">
+  <text id="tag" font-size="18" fill="#3B5B8C" letter-spacing="2" x="64" y="74">4 · СТРАТЕГИЯ ЖӘНЕ ХАБАРЛАМА</text>
+  <text id="title" font-size="40" fill="#1F3A5F" font-family="Trebuchet MS" x="64" y="124">Хабарламаны әзірлеу: AIDA</text>
+</g>
+<g id="ai1" data-pptx-bounds="64 160 600 90">
+  <rect x="64" y="160" width="600" height="90" rx="18" fill="#1F3A5F" />
+  <text id="al1" font-size="30" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="364" y="200">A · Назар</text>
+  <text id="ae1" font-size="18" fill="#FFFFFF" text-anchor="middle" x="364" y="228">Attention</text>
+</g>
+<g id="am1" data-pptx-bounds="720 160 496 90">
+  <text id="amt1" font-size="24" fill="#1B2A41" x="720" y="200">Тақырып, сұрақ, күтпеген дерек</text>
+</g>
+<g id="ai2" data-pptx-bounds="114 270 500 90">
+  <rect x="114" y="270" width="500" height="90" rx="18" fill="#3B5B8C" />
+  <text id="al2" font-size="30" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" text-anchor="middle" x="364" y="310">I · Қызығушылық</text>
+  <text id="ae2" font-size="18" fill="#FFFFFF" text-anchor="middle" x="364" y="338">Interest</text>
+</g>
+<g id="am2" data-pptx-bounds="720 270 496 90">
+  <text id="amt2" font-size="24" fill="#1B2A41" x="720" y="310">Мәселе мен пайданы көрсету</text>
+</g>
+<g id="ai3" data-pptx-bounds="164 380 400 90">
+  <rect x="164" y="380" width="400" height="90" rx="18" fill="#9DB4D6" />
+  <text id="al3" font-size="30" font-weight="bold" font-family="Trebuchet MS" fill="#1F3A5F" text-anchor="middle" x="364" y="420">D · Қалау</text>
+  <text id="ae3" font-size="18" fill="#1F3A5F" text-anchor="middle" x="364" y="448">Desire</text>
+</g>
+<g id="am3" data-pptx-bounds="720 380 496 90">
+  <text id="amt3" font-size="24" fill="#1B2A41" x="720" y="420">Дәлел, мысал, оң нәтиже</text>
+</g>
+<g id="ai4" data-pptx-bounds="214 490 300 90">
+  <rect x="214" y="490" width="300" height="90" rx="18" fill="#C9D6E8" />
+  <text id="al4" font-size="30" font-weight="bold" font-family="Trebuchet MS" fill="#1F3A5F" text-anchor="middle" x="364" y="530">A · Әрекет</text>
+  <text id="ae4" font-size="18" fill="#1F3A5F" text-anchor="middle" x="364" y="558">Action</text>
+</g>
+<g id="am4" data-pptx-bounds="720 490 496 90">
+  <text id="amt4" font-size="24" fill="#1B2A41" x="720" y="530">Нақты қадам және мерзім</text>
+</g>
+<g id="an" data-pptx-bounds="64 620 1152 40">
+  <text id="an-t" font-size="18" fill="#5B6B82" x="64" y="646">AIDA моделін 1898 жылы американдық маркетолог Э. Сент-Эльмо Льюис ұсынған: аудитория «воронка» арқылы әрекетке келеді.</text>
+</g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#5B6B82" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">14</text>
+</g>
+</svg>

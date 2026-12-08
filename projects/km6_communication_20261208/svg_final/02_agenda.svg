@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="toc">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<rect data-pptx-role="decoration" id="deco1" x="0" y="0" width="440" height="720" rx="0" fill="#1F3A5F" />
+<circle data-pptx-role="decoration" id="deco2" cx="0" cy="720" r="160" fill="#2B4C7A" />
+<g id="lp" data-pptx-bounds="64 90 360 100">
+  <text id="ag-h" font-size="40" font-weight="bold" font-family="Trebuchet MS" fill="#FFFFFF" x="64" y="124">Жоспар</text>
+  <text id="ag-s" font-size="24" fill="#C9D6E8" x="64" y="170">5 бөлім · 18 слайд</text>
+</g>
+<g id="row1" data-pptx-bounds="500 134 716 80">
+  <circle cx="540" cy="170" r="28" fill="#1F3A5F" /><text id="rn1" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="540" y="178">1</text>
+  <text fill="#1B2A41" font-size="24" id="rt1" x="596" y="164">Коммуникация ұғымы, мақсаты, міндеттері,</text><text fill="#1B2A41" font-size="24" id="rt1-line-2" x="596" y="194">түрлері мен нысандары</text></g>
+<g id="row2" data-pptx-bounds="500 234 716 80">
+  <circle cx="540" cy="270" r="28" fill="#1F3A5F" /><text id="rn2" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="540" y="278">2</text>
+  <text fill="#1B2A41" font-size="24" id="rt2" x="596" y="264">Коммуникациялық кампанияны жоспарлау</text><text fill="#1B2A41" font-size="24" id="rt2-line-2" x="596" y="294">кезеңдері, процесті ұйымдастыру</text></g>
+<g id="row3" data-pptx-bounds="500 334 716 80">
+  <circle cx="540" cy="370" r="28" fill="#1F3A5F" /><text id="rn3" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="540" y="378">3</text>
+  <text id="rt3" font-size="24" fill="#1B2A41" x="596" y="378">Мақсатты аудитория және сегменттеу</text>
+</g>
+<g id="row4" data-pptx-bounds="500 434 716 80">
+  <circle cx="540" cy="470" r="28" fill="#1F3A5F" /><text id="rn4" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="540" y="478">4</text>
+  <text fill="#1B2A41" font-size="24" id="rt4" x="596" y="464">Коммуникациялық стратегия, хабарлама және</text><text fill="#1B2A41" font-size="24" id="rt4-line-2" x="596" y="494">оған қойылатын талаптар</text></g>
+<g id="row5" data-pptx-bounds="500 534 716 80">
+  <circle cx="540" cy="570" r="28" fill="#1F3A5F" /><text id="rn5" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" x="540" y="578">5</text>
+  <text id="rt5" font-size="24" fill="#1B2A41" x="596" y="578">Коммуникация арналарын таңдау</text>
+</g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#5B6B82" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">2</text>
+</g>
+</svg>

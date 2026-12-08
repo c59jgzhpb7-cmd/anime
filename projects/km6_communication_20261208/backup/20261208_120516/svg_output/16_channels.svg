@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri" data-pptx-page-role="content">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3B5B8C" /></marker></defs>
+<rect id="bg" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-role="background" />
+<path data-pptx-role="decoration" id="decor" d="M1280 0 L1280 190 A190 190 0 0 1 1090 0 Z" fill="#E8EEF6" />
+<g id="head" data-pptx-bounds="64 56 1000 90" font-weight="bold">
+  <text id="tag" font-size="18" fill="#3B5B8C" letter-spacing="2" x="64" y="74">5 · КОММУНИКАЦИЯ АРНАЛАРЫ</text>
+  <text id="title" font-size="40" fill="#1F3A5F" font-family="Trebuchet MS" x="64" y="124">Коммуникация арналары</text>
+</g>
+<g id="fam1" data-pptx-bounds="64 160 270 400">
+  <rect x="64" y="160" width="270" height="400" rx="20" fill="#E8EEF6" />
+  <circle cx="199" cy="236" r="50" fill="#1F3A5F" />
+  <use data-icon="tabler-outline/file-text" x="175" y="212" width="48" height="48" fill="#FFFFFF" stroke-width="2" />
+  <text id="fh1" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="199" y="330">Жазбаша және<tspan x="199" dy="30">баспа</tspan></text>
+  <circle cx="100" cy="413" r="5" fill="#3B5B8C" />
+  <text id="fi00" font-size="18" fill="#1B2A41" x="118" y="420">хат, баяндама</text>
+  <circle cx="100" cy="457" r="5" fill="#3B5B8C" />
+  <text id="fi01" font-size="18" fill="#1B2A41" x="118" y="464">ақпарат тақтасы</text>
+  <circle cx="100" cy="501" r="5" fill="#3B5B8C" />
+  <text id="fi02" font-size="18" fill="#1B2A41" x="118" y="508">ішкі журнал</text>
+</g>
+<g id="fam2" data-pptx-bounds="358 160 270 400">
+  <rect x="358" y="160" width="270" height="400" rx="20" fill="#E8EEF6" />
+  <circle cx="493" cy="236" r="50" fill="#1F3A5F" />
+  <use data-icon="tabler-outline/device-mobile" x="469" y="212" width="48" height="48" fill="#FFFFFF" stroke-width="2" />
+  <text id="fh2" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="493" y="330">Цифрлық</text>
+  <circle cx="394" cy="413" r="5" fill="#3B5B8C" />
+  <text id="fi10" font-size="18" fill="#1B2A41" x="412" y="420">e-mail</text>
+  <circle cx="394" cy="457" r="5" fill="#3B5B8C" />
+  <text id="fi11" font-size="18" fill="#1B2A41" x="412" y="464">интранет</text>
+  <circle cx="394" cy="501" r="5" fill="#3B5B8C" />
+  <text id="fi12" font-size="18" fill="#1B2A41" x="412" y="508">мессенджер</text>
+</g>
+<g id="fam3" data-pptx-bounds="652 160 270 400">
+  <rect x="652" y="160" width="270" height="400" rx="20" fill="#E8EEF6" />
+  <circle cx="787" cy="236" r="50" fill="#1F3A5F" />
+  <use data-icon="tabler-outline/video" x="763" y="212" width="48" height="48" fill="#FFFFFF" stroke-width="2" />
+  <text id="fh3" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="787" y="330">Аудио-визуалды</text>
+  <circle cx="688" cy="413" r="5" fill="#3B5B8C" />
+  <text id="fi20" font-size="18" fill="#1B2A41" x="706" y="420">теледидар, бейне</text>
+  <circle cx="688" cy="457" r="5" fill="#3B5B8C" />
+  <text id="fi21" font-size="18" fill="#1B2A41" x="706" y="464">подкаст</text>
+  <circle cx="688" cy="501" r="5" fill="#3B5B8C" />
+  <text id="fi22" font-size="18" fill="#1B2A41" x="706" y="508">вебинар</text>
+</g>
+<g id="fam4" data-pptx-bounds="946 160 270 400">
+  <rect x="946" y="160" width="270" height="400" rx="20" fill="#E8EEF6" />
+  <circle cx="1081" cy="236" r="50" fill="#1F3A5F" />
+  <use data-icon="tabler-outline/users" x="1057" y="212" width="48" height="48" fill="#FFFFFF" stroke-width="2" />
+  <text id="fh4" font-size="24" fill="#1F3A5F" font-weight="bold" text-anchor="middle" x="1081" y="330">Жеке, бетпе-бет</text>
+  <circle cx="982" cy="413" r="5" fill="#3B5B8C" />
+  <text id="fi30" font-size="18" fill="#1B2A41" x="1000" y="420">жиналыс, брифинг</text>
+  <circle cx="982" cy="457" r="5" fill="#3B5B8C" />
+  <text id="fi31" font-size="18" fill="#1B2A41" x="1000" y="464">тренинг</text>
+  <circle cx="982" cy="501" r="5" fill="#3B5B8C" />
+  <text id="fi32" font-size="18" fill="#1B2A41" x="1000" y="508">іс-шара</text>
+</g>
+<g id="fb" data-pptx-bounds="64 588 1152 72">
+  <rect x="64" y="588" width="1152" height="72" rx="20" fill="#1F3A5F" />
+  <text id="fb-t" font-size="24" fill="#FFFFFF" x="90" y="632">Бір арна жеткіліксіз: арналарды біріктіру (мультиарна) қамтуды арттырады.</text>
+</g>
+<g id="foot" data-pptx-bounds="64 672 1152 28" fill="#5B6B82" font-size="14">
+  <text id="ft" x="64" y="690">КМ6 · Басқарудағы коммуникация</text>
+  <text id="pn" text-anchor="end" x="1216" y="690">16</text>
+</g>
+</svg>
